@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Eashal 👋
 
-<!--
-**eashal-fatima/eashal-fatima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Second-year **BS Cyber Security** student at **FAST-NUCES Islamabad**, interested in governance, risk and compliance, cryptography and web security.
 
-Here are some ideas to get you started:
+- 🏆 Finalist, **PakCrypt26** national cryptography competition (NCCS)
+- 📜 Cisco **Cyber Threat Management** · Google **AI Fundamentals**
+- 🔐 Currently learning: ISO 27001, SOC 2, NIST CSF and web security (PortSwigger Academy)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- **Online Judge System:** C++/SFML coding-contest platform with authentication, sessions and custom data structures
+
+### Connect
+[LinkedIn](https://www.linkedin.com/in/eashal-fatima-2a2722426)
